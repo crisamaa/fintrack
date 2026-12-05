@@ -6989,3 +6989,25 @@
 {"at":"2026-12-05T08:40:43Z","duration_ms":82,"error":null,"http_status":null,"id":6989,"new_postings":0,"outcome":"ok","postings":1,"run_id":78,"source_id":"greenhouse:feedzai"}
 {"at":"2026-12-05T08:40:43Z","duration_ms":1023,"error":null,"http_status":null,"id":6990,"new_postings":0,"outcome":"ok","postings":7,"run_id":78,"source_id":"ashby:upvest"}
 {"at":"2026-12-05T08:40:43Z","duration_ms":101,"error":null,"http_status":null,"id":6991,"new_postings":0,"outcome":"ok","postings":2,"run_id":78,"source_id":"greenhouse:bitpanda"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1182,"error":"invalid: https://api.ashbyhq.com/posting-api/job-board/pennylane: response larger than 5000000 bytes","http_status":null,"id":6992,"new_postings":null,"outcome":"invalid","postings":null,"run_id":79,"source_id":"ashby:pennylane"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":2020,"error":null,"http_status":200,"id":6993,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":79,"source_id":"page:f7ba073e2d"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":136,"error":null,"http_status":null,"id":6994,"new_postings":0,"outcome":"ok","postings":5,"run_id":79,"source_id":"ashby:alan"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1296,"error":null,"http_status":null,"id":6995,"new_postings":0,"outcome":"ok","postings":4,"run_id":79,"source_id":"greenhouse:raisin"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":21,"error":null,"http_status":null,"id":6996,"new_postings":0,"outcome":"ok","postings":1,"run_id":79,"source_id":"ashby:wayflyer"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1225,"error":null,"http_status":null,"id":6997,"new_postings":0,"outcome":"ok","postings":1,"run_id":79,"source_id":"personio:flossbach-von-storch-ag@de"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":48,"error":null,"http_status":null,"id":6998,"new_postings":0,"outcome":"ok","postings":1,"run_id":79,"source_id":"greenhouse:generalatlantic"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1105,"error":"rate_limited: GET https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs: HTTP 429","http_status":429,"id":6999,"new_postings":null,"outcome":"rate_limited","postings":null,"run_id":79,"source_id":"workday:blackstone/Blackstone_Careers"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":32,"error":null,"http_status":null,"id":7000,"new_postings":0,"outcome":"ok","postings":2,"run_id":79,"source_id":"ashby:mollie"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1023,"error":null,"http_status":null,"id":7001,"new_postings":0,"outcome":"ok","postings":2,"run_id":79,"source_id":"ashby:ledger"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":99,"error":null,"http_status":null,"id":7002,"new_postings":0,"outcome":"ok","postings":6,"run_id":79,"source_id":"greenhouse:stepstone"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1021,"error":null,"http_status":null,"id":7003,"new_postings":0,"outcome":"ok","postings":1,"run_id":79,"source_id":"greenhouse:scalapaysrl"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1036,"error":null,"http_status":null,"id":7004,"new_postings":0,"outcome":"ok","postings":1,"run_id":79,"source_id":"greenhouse:moonfare"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1043,"error":null,"http_status":null,"id":7005,"new_postings":0,"outcome":"ok","postings":3,"run_id":79,"source_id":"greenhouse:flowtraders"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1027,"error":null,"http_status":null,"id":7006,"new_postings":0,"outcome":"ok","postings":1,"run_id":79,"source_id":"greenhouse:feedzai"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":14,"error":null,"http_status":null,"id":7007,"new_postings":0,"outcome":"ok","postings":1,"run_id":79,"source_id":"ashby:billie"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1028,"error":null,"http_status":null,"id":7008,"new_postings":0,"outcome":"ok","postings":7,"run_id":79,"source_id":"ashby:upvest"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1035,"error":null,"http_status":null,"id":7009,"new_postings":0,"outcome":"ok","postings":3,"run_id":79,"source_id":"ashby:qonto"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":166,"error":null,"http_status":null,"id":7010,"new_postings":0,"outcome":"ok","postings":2,"run_id":79,"source_id":"greenhouse:sumup"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1325,"error":null,"http_status":null,"id":7011,"new_postings":0,"outcome":"ok","postings":3,"run_id":79,"source_id":"personio:auxmoney-gmbh@de"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":63,"error":null,"http_status":null,"id":7012,"new_postings":0,"outcome":"ok","postings":7,"run_id":79,"source_id":"greenhouse:lincolninternational"}
+{"at":"2026-12-05T17:39:15Z","duration_ms":1065,"error":null,"http_status":null,"id":7013,"new_postings":0,"outcome":"ok","postings":2,"run_id":79,"source_id":"greenhouse:bitpanda"}
