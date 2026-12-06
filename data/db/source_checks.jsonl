@@ -7253,3 +7253,24 @@
 {"at":"2026-12-06T14:07:22Z","duration_ms":1181,"error":null,"http_status":200,"id":7253,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":81,"source_id":"page:e43ebacbe7"}
 {"at":"2026-12-06T14:07:22Z","duration_ms":1335,"error":null,"http_status":null,"id":7254,"new_postings":0,"outcome":"empty","postings":0,"run_id":81,"source_id":"recruitee:pacifico"}
 {"at":"2026-12-06T14:07:22Z","duration_ms":1199,"error":"rate_limited: GET https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs: HTTP 429","http_status":429,"id":7255,"new_postings":null,"outcome":"rate_limited","postings":null,"run_id":81,"source_id":"workday:ntrs/northerntrust"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":15054,"error":null,"http_status":null,"id":7256,"new_postings":3,"outcome":"ok","postings":4,"run_id":82,"source_id":"workday:hl/Campus"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1458,"error":null,"http_status":null,"id":7257,"new_postings":0,"outcome":"ok","postings":1,"run_id":82,"source_id":"ashby:wayflyer"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":2430,"error":null,"http_status":200,"id":7258,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":82,"source_id":"page:f7ba073e2d"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":127,"error":null,"http_status":null,"id":7259,"new_postings":0,"outcome":"ok","postings":5,"run_id":82,"source_id":"ashby:alan"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1305,"error":null,"http_status":null,"id":7260,"new_postings":0,"outcome":"ok","postings":1,"run_id":82,"source_id":"greenhouse:feedzai"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1417,"error":null,"http_status":null,"id":7261,"new_postings":0,"outcome":"ok","postings":1,"run_id":82,"source_id":"personio:flossbach-von-storch-ag@de"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":68,"error":null,"http_status":null,"id":7262,"new_postings":0,"outcome":"ok","postings":2,"run_id":82,"source_id":"ashby:mollie"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":159,"error":null,"http_status":null,"id":7263,"new_postings":0,"outcome":"ok","postings":4,"run_id":82,"source_id":"greenhouse:raisin"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1091,"error":null,"http_status":null,"id":7264,"new_postings":0,"outcome":"ok","postings":6,"run_id":82,"source_id":"greenhouse:stepstone"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":74,"error":null,"http_status":null,"id":7265,"new_postings":0,"outcome":"ok","postings":3,"run_id":82,"source_id":"ashby:qonto"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":973,"error":null,"http_status":null,"id":7266,"new_postings":0,"outcome":"ok","postings":1,"run_id":82,"source_id":"greenhouse:scalapaysrl"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1076,"error":null,"http_status":null,"id":7267,"new_postings":0,"outcome":"ok","postings":3,"run_id":82,"source_id":"greenhouse:flowtraders"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1264,"error":null,"http_status":null,"id":7268,"new_postings":0,"outcome":"ok","postings":3,"run_id":82,"source_id":"personio:auxmoney-gmbh@de"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":75,"error":null,"http_status":null,"id":7269,"new_postings":0,"outcome":"ok","postings":1,"run_id":82,"source_id":"greenhouse:moonfare"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":25,"error":null,"http_status":null,"id":7270,"new_postings":0,"outcome":"ok","postings":1,"run_id":82,"source_id":"ashby:billie"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1045,"error":null,"http_status":null,"id":7271,"new_postings":0,"outcome":"ok","postings":2,"run_id":82,"source_id":"greenhouse:bitpanda"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":59,"error":null,"http_status":null,"id":7272,"new_postings":0,"outcome":"ok","postings":2,"run_id":82,"source_id":"ashby:ledger"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1065,"error":null,"http_status":null,"id":7273,"new_postings":0,"outcome":"ok","postings":7,"run_id":82,"source_id":"ashby:upvest"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":175,"error":null,"http_status":null,"id":7274,"new_postings":0,"outcome":"ok","postings":7,"run_id":82,"source_id":"greenhouse:lincolninternational"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1052,"error":null,"http_status":null,"id":7275,"new_postings":0,"outcome":"ok","postings":1,"run_id":82,"source_id":"greenhouse:generalatlantic"}
+{"at":"2026-12-06T23:01:53Z","duration_ms":1181,"error":null,"http_status":null,"id":7276,"new_postings":0,"outcome":"ok","postings":2,"run_id":82,"source_id":"greenhouse:sumup"}
