@@ -9137,3 +9137,46 @@
 {"at":"2026-12-17T11:23:47Z","duration_ms":1765,"error":null,"http_status":200,"id":9137,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":99,"source_id":"page:ea4a80da37"}
 {"at":"2026-12-17T11:23:47Z","duration_ms":2991,"error":null,"http_status":200,"id":9138,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":99,"source_id":"page:24d55f7e8c"}
 {"at":"2026-12-17T11:23:47Z","duration_ms":1501,"error":null,"http_status":200,"id":9139,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":99,"source_id":"page:ffc1ed443b"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1680,"error":"rate_limited: GET https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs: HTTP 429","http_status":429,"id":9140,"new_postings":null,"outcome":"rate_limited","postings":null,"run_id":100,"source_id":"workday:barclays/External_Career_Site_Barclays"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1644,"error":"rate_limited: GET https://tritonpartners.wd3.myworkdayjobs.com/wday/cxs/tritonpartners/External/jobs: HTTP 429","http_status":429,"id":9141,"new_postings":null,"outcome":"rate_limited","postings":null,"run_id":100,"source_id":"workday:tritonpartners/External"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2041,"error":null,"http_status":200,"id":9142,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:7638deeade"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":3105,"error":null,"http_status":200,"id":9143,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:526a0811f4"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1204,"error":null,"http_status":200,"id":9144,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:a3606775fa"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2079,"error":null,"http_status":304,"id":9145,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:275437aa18"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":3048,"error":null,"http_status":200,"id":9146,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:72bdcf4eb5"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":4278,"error":null,"http_status":200,"id":9147,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:7f46550259"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1056,"error":null,"http_status":null,"id":9148,"new_postings":0,"outcome":"empty","postings":0,"run_id":100,"source_id":"greenhouse:moonfare"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1418,"error":null,"http_status":200,"id":9149,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:b62091d3a4"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1705,"error":null,"http_status":200,"id":9150,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:96b55bc0aa"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1736,"error":null,"http_status":200,"id":9151,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:4fdffe6ffc"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2867,"error":null,"http_status":200,"id":9152,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:dd13182e41"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1982,"error":null,"http_status":null,"id":9153,"new_postings":0,"outcome":"empty","postings":0,"run_id":100,"source_id":"recruitee:pacifico"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1076,"error":null,"http_status":200,"id":9154,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:4b1d68ba93"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1617,"error":null,"http_status":200,"id":9155,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:9ff7ed8417"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2317,"error":null,"http_status":200,"id":9156,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:5c6d63da18"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":12107,"error":null,"http_status":200,"id":9157,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:c74c540b69"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1824,"error":null,"http_status":200,"id":9158,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:cf5c66b603"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1399,"error":null,"http_status":200,"id":9159,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:92d814736b"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1645,"error":null,"http_status":200,"id":9160,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:ef087f50a0"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1792,"error":null,"http_status":200,"id":9161,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:f544cfd3c3"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1436,"error":null,"http_status":200,"id":9162,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:3a5b266700"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1481,"error":null,"http_status":200,"id":9163,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:d7dfdeedf8"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1302,"error":null,"http_status":200,"id":9164,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:04c8f069b0"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1835,"error":null,"http_status":200,"id":9165,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:5e110c8d52"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1789,"error":null,"http_status":200,"id":9166,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:75a26189e9"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2634,"error":null,"http_status":200,"id":9167,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:7d62e861c6"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2095,"error":null,"http_status":200,"id":9168,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:58c0e9187a"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1582,"error":null,"http_status":200,"id":9169,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:2a13a0622b"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1831,"error":null,"http_status":200,"id":9170,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:23a757892b"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":3725,"error":null,"http_status":200,"id":9171,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:be1c1acc6b"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1592,"error":null,"http_status":304,"id":9172,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:677700ff5d"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2145,"error":null,"http_status":200,"id":9173,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:82c120f279"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1868,"error":null,"http_status":200,"id":9174,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:c6cf570862"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2071,"error":"gone: GET https://www.banquedeluxembourg.com/en/bank/bl/careers/careers-a-human-approach-to-managing-our-resources: HTTP 404","http_status":404,"id":9175,"new_postings":null,"outcome":"gone","postings":null,"run_id":100,"source_id":"page:d791aaad55"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1094,"error":null,"http_status":200,"id":9176,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:bcd85bc48f"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1279,"error":null,"http_status":200,"id":9177,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:f3d72e20bb"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1994,"error":null,"http_status":200,"id":9178,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:349c89ac93"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1409,"error":null,"http_status":200,"id":9179,"new_postings":null,"outcome":"deferred","postings":null,"run_id":100,"source_id":"page:23eb4c4d90"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":2764,"error":null,"http_status":200,"id":9180,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:85fc2b1851"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1182,"error":null,"http_status":200,"id":9181,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:1114a6cf75"}
+{"at":"2026-12-17T18:11:35Z","duration_ms":1364,"error":null,"http_status":200,"id":9182,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":100,"source_id":"page:0e53f54aa2"}
