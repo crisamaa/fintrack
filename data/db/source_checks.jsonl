@@ -9061,3 +9061,5 @@
 {"at":"2026-12-16T19:14:49Z","duration_ms":1059,"error":null,"http_status":null,"id":9061,"new_postings":0,"outcome":"ok","postings":7,"run_id":97,"source_id":"greenhouse:stepstone"}
 {"at":"2026-12-16T19:14:49Z","duration_ms":1038,"error":null,"http_status":null,"id":9062,"new_postings":0,"outcome":"ok","postings":7,"run_id":97,"source_id":"greenhouse:lincolninternational"}
 {"at":"2026-12-16T19:14:49Z","duration_ms":1028,"error":null,"http_status":null,"id":9063,"new_postings":0,"outcome":"ok","postings":1,"run_id":97,"source_id":"greenhouse:generalatlantic"}
+{"at":"2026-12-17T01:40:35Z","duration_ms":1998,"error":null,"http_status":null,"id":9064,"new_postings":0,"outcome":"empty","postings":0,"run_id":98,"source_id":"workday:hl/Corporate"}
+{"at":"2026-12-17T01:40:35Z","duration_ms":1139,"error":"rate_limited: GET https://athene.wd5.myworkdayjobs.com/wday/cxs/athene/Apollo_Careers/jobs: HTTP 429","http_status":429,"id":9065,"new_postings":null,"outcome":"rate_limited","postings":null,"run_id":98,"source_id":"workday:athene/Apollo_Careers"}
