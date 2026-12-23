@@ -1,8 +1,8 @@
 {"key":"audit:benchmark","value":"cdd3d20a98c9299fbee1a288791e74bba95bcee7"}
 {"key":"audit:last","value":"2026-12-18T15:31:48Z"}
 {"key":"digest:last","value":"2026-12-20T05:49:54Z"}
-{"key":"directory:finma:last_error","value":"2026-12-23T00:56:14Z format_changed: FINMA list: no firm names found in the PDF"}
+{"key":"directory:finma:last_error","value":"2026-12-23T06:50:10Z format_changed: FINMA list: no firm names found in the PDF"}
 {"key":"directory:finma:last_success","value":"2026-11-04T23:20:12Z"}
 {"key":"legacy_id_map","value":"{}"}
 {"key":"legacy_imported","value":"{\"at\":\"2026-11-04T23:15:28Z\",\"imported\":0,\"mapped\":{},\"roles\":0,\"states\":247}"}
-{"key":"run_lock","value":"2026-12-23T00:56:13Z"}
+{"key":"run_lock","value":"2026-12-23T06:50:09Z"}
