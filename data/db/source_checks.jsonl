@@ -9309,3 +9309,35 @@
 {"at":"2026-12-27T00:18:01Z","duration_ms":1210,"error":null,"http_status":200,"id":11260,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":132,"source_id":"page:ca8ba8fe44"}
 {"at":"2026-12-27T00:18:01Z","duration_ms":2722,"error":null,"http_status":200,"id":11261,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":132,"source_id":"page:953ea8c9d8"}
 {"at":"2026-12-27T00:18:01Z","duration_ms":41386,"error":"unavailable: GET https://www.abs.ch/de/mitarbeiten: timed out","http_status":null,"id":11262,"new_postings":null,"outcome":"unavailable","postings":null,"run_id":132,"source_id":"page:f544cfd3c3"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2380,"error":null,"http_status":200,"id":11263,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:f544cfd3c3"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":3431,"error":null,"http_status":200,"id":11264,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:2620893d2c"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1942,"error":null,"http_status":200,"id":11265,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:96b55bc0aa"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":3029,"error":null,"http_status":200,"id":11266,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:e59f1d0c68"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1220,"error":"unavailable: GET https://www.degroofpetercam.com/en-be/jobs-finance: HTTP 503","http_status":503,"id":11267,"new_postings":null,"outcome":"unavailable","postings":null,"run_id":133,"source_id":"page:9ce4354fb7"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":13052,"error":null,"http_status":200,"id":11268,"new_postings":null,"outcome":"deferred","postings":null,"run_id":133,"source_id":"page:d3fc3a9095"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1872,"error":null,"http_status":200,"id":11269,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:f3d72e20bb"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2278,"error":null,"http_status":200,"id":11270,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:9f710db5d7"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1403,"error":null,"http_status":304,"id":11271,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:89cad756d1"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2621,"error":null,"http_status":200,"id":11272,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:9d60bf26ff"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1149,"error":null,"http_status":304,"id":11273,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:23eb4c4d90"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1496,"error":null,"http_status":null,"id":11274,"new_postings":0,"outcome":"empty","postings":0,"run_id":133,"source_id":"recruitee:cornerbancasa"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1303,"error":null,"http_status":null,"id":11275,"new_postings":0,"outcome":"empty","postings":0,"run_id":133,"source_id":"lever:swile"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1204,"error":null,"http_status":null,"id":11276,"new_postings":0,"outcome":"empty","postings":0,"run_id":133,"source_id":"greenhouse:adyen"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1776,"error":null,"http_status":null,"id":11277,"new_postings":0,"outcome":"ok","postings":2,"run_id":133,"source_id":"personio:flossbach-von-storch-ag@de"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2467,"error":null,"http_status":200,"id":11278,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:4b5d2f1583"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":86,"error":null,"http_status":null,"id":11279,"new_postings":0,"outcome":"ok","postings":3,"run_id":133,"source_id":"greenhouse:raisin"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2088,"error":null,"http_status":200,"id":11280,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:bee3e5c86a"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1158,"error":null,"http_status":null,"id":11281,"new_postings":0,"outcome":"ok","postings":1,"run_id":133,"source_id":"ashby:mollie"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1861,"error":null,"http_status":200,"id":11282,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:34ff63914d"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2491,"error":null,"http_status":200,"id":11283,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:ed72dcd7a6"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":5231,"error":null,"http_status":200,"id":11284,"new_postings":null,"outcome":"deferred","postings":null,"run_id":133,"source_id":"page:c5ce2738bf"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":3295,"error":null,"http_status":200,"id":11285,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:56410232cf"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2796,"error":null,"http_status":304,"id":11286,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:6872077bea"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2097,"error":"rate_limited: GET https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs: HTTP 429","http_status":429,"id":11287,"new_postings":null,"outcome":"rate_limited","postings":null,"run_id":133,"source_id":"workday:ardian/ArdianCareers"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2114,"error":null,"http_status":200,"id":11288,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:733ccc3e5a"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2129,"error":null,"http_status":304,"id":11289,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:58c0e9187a"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":4257,"error":null,"http_status":200,"id":11290,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:1b2a990445"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":3466,"error":null,"http_status":200,"id":11291,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:f59cced046"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":2971,"error":null,"http_status":200,"id":11292,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:4b48d6ba84"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1135,"error":null,"http_status":200,"id":11293,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:e43ebacbe7"}
+{"at":"2026-12-27T06:47:19Z","duration_ms":1539,"error":null,"http_status":200,"id":11294,"new_postings":null,"outcome":"not_modified","postings":null,"run_id":133,"source_id":"page:ffc1ed443b"}
